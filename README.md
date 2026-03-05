@@ -7,8 +7,7 @@ Agentic fan engagement intelligence for sports teams
 FanPulse AI is an agentic, AI-powered assistant built to help sports teams deeply understand their fans and improve the game-day experience.
 
 Inspired by a simple but powerful question — “What do fans actually want?” — FanPulse AI turns scattered fan feedback and operational data into clear, actionable insights. Instead of digging through surveys or dashboards, team owners can ask natural-language questions and get instant, data-backed answers.
-
-Built for the IBM AI Experiential Learning Lab – Sports Industry Challenge, FanPulse AI addresses Challenge 1: Deepening Fan Engagement.
+ FanPulse AI addresses Challenge 1: Deepening Fan Engagement.
 
 🎯 What FanPulse AI Does
 
@@ -72,9 +71,7 @@ Responds in clear, conversational language
 
 This allows the system to behave like a virtual front-office analyst, not a static dashboard.
 
-🧪 IBM watsonx Usage
 
-FanPulse AI is designed to integrate with IBM watsonx.ai, using Granite foundation models for:
 
 Natural-language understanding
 
